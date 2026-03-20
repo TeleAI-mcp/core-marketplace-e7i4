@@ -1,2 +1,3 @@
-# core-marketplace-e7i4
-Automated issue comment bot repository
+# Core Marketplace E7I4
+
+Automated issue comment bot repository.
